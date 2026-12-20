@@ -1,0 +1,14 @@
+.env
+.env.*
+*.pem
+*.key
+*.jar
+*.log
+*.class
+node_modules/
+target/
+.idea/
+.vscode/
+.DS_Store
+frontend/dist/
+frontend/site/

@@ -1,0 +1,15 @@
+{
+  "name": "mediguide",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/main.jsx --bundle --define:import.meta.env.DEMO=false --minify --outfile=dist/app.js && node -e \"require('fs').copyFileSync('index.html','dist/index.html')\"",
+    "demo": "node demo.mjs"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
